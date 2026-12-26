@@ -1,0 +1,35 @@
+{
+  "name": "Verdant Atelier \u2014 Eco-Intelligence",
+  "short_name": "Verdant Atelier",
+  "description": "Smart Waste Collection, Recycling & Environmental Analytics System (UE26CS151A Level 3 Hackathon)",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "fullscreen",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#07120e",
+  "theme_color": "#07120e",
+  "categories": [
+    "utilities",
+    "productivity",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
