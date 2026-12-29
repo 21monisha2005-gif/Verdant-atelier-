@@ -159,6 +159,8 @@ Verdant Atelier aims to:
 
 To transform waste management into a smarter, more transparent, and environmentally responsible process through technology.
 
-Verdant Atelier — Where Technology Meets Sustainability.<img width="720" height="1600" alt="1000130666" src="https://github.com/user-attachments/assets/f65174d5-a739-4902-9819-ad1ee6d45811" />
-<img width="720" height="1600" alt="1000130667" src="https://github.com/user-attachments/assets/7c3b0833-b91c-41b0-9163-ebc55c36dafc" />
-<img width="720" height="1600" alt="1000130668" src="https://github.com/user-attachments/assets/a0495d25-a5f5-46e8-b223-7be6e71886af" />
+Verdant Atelier — Where Technology Meets Sustainability.<img width="1593" height="974" alt="Screenshot_29-12-2026_13523_localhost" src="https://github.com/user-attachments/assets/9d0eed70-3d3c-4865-a4e6-1f851da9b1c5" />
+<img width="1951" height="1825" alt="Screenshot_29-12-2026_13513_" src="https://github.com/user-attachments/assets/0cfe28f8-f893-4358-aee3-f0f818cb94fa" />
+<img width="1691" height="1126" alt="Screenshot_29-12-2026_13426_localhost" src="https://github.com/user-attachments/assets/aa2cb797-0439-4a31-8340-32d50a8b2931" />
+<img width="1945" height="1127" alt="Screenshot_29-12-2026_13340_localhost" src="https://github.com/user-attachments/assets/8d5e610d-1bc5-43f8-af59-29fd3b3bc76d" />
+<img width="2394" height="1140" alt="Screenshot_29-12-2026_1335_localhost" src="https://github.com/user-attachments/assets/2280921c-a488-4895-bb0b-7cb49f60de8c" />
